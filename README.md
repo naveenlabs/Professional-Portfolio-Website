@@ -7,6 +7,7 @@
 [![Status: Complete](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Module](https://img.shields.io/badge/CM1040-Web%20Development-515ada?style=for-the-badge)]()
+[![Assessment](https://img.shields.io/badge/Assessment-Final-515ada?style=for-the-badge)]()
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)]()
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)]()
@@ -144,5 +145,5 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 <br/>
-<sub>Built for <b>CM1040 Web Development</b> · BSc Computer Science, University of London</sub>
+<sub>Built for <b>CM1040 Web Development</b> (final) · BSc Computer Science, University of London</sub>
 </div>
